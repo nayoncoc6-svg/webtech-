@@ -1,0 +1,58 @@
+.body
+{
+    background-color: beige;
+    margin: auto;
+}
+
+section {
+    border: 3px solid #333;        /* Border around profile section */
+    padding: 30px;                  /* Padding inside profile container */
+    background-color: #ffffff;      /* Light background for profile section */
+    margin-bottom: 30px;            /* Margin after profile section */
+    width: 80%;                      /* Fixed width */
+    margin-left: auto;                /* Center the section */
+    margin-right: auto;               /* Center the section */
+}
+header {
+    margin-bottom: 30px;             /* Margin between header and section */
+}
+.pic{
+    margin: 25px 50px 5px 100px;
+    height:300px;
+    border-radius: 80px;
+    
+}
+footer {
+    margin-top: 30px;                 /* Margin before footer */
+    height: 30px;                      /* Footer height */
+    background-color: #ddd;            /* Footer background */
+}
+
+.pic{
+    margin: 25px 50px 5px 100px;
+    height:300px;
+    border-radius: 80px;               /* Rounded image corners */
+    
+}
+
+
+
+.table{
+    border: dashed;
+}
+.color{
+    color: blue;
+}
+.table{
+   padding-left: 30px;
+   padding-right: 30px;
+   padding-bottom: 50px;
+   padding-top: 50px;
+    
+}
+.bio {
+    background-color: #f0f0f0;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
